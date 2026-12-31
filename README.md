@@ -8,10 +8,16 @@ Each player needs their own Steam copy of Gothic 1 Remake. Back up `%LOCALAPPDAT
 
 ## Install
 
-1. Install [UE4SS for Gothic 1 Remake](https://www.nexusmods.com/gothic1remake/mods/524) into `Gothic 1 Remake\G1R\Binaries\Win64`.
+Unpack the zip into the `Gothic 1 Remake` folder.
+
+If you already play with UE4SS mods, you are done. Use **F8**, **F11** and **F9**.
+
+If this is a fresh Steam install:
+
+1. Install [UE4SS for Gothic 1 Remake](https://www.nexusmods.com/gothic1remake/mods/524).
 2. If the game closes on start, use the [UE4SS Enabler](https://github.com/BAH4EC/Gothic-1-Remake-UE4SS-Enabler).
-3. Unpack the zip into the `Gothic 1 Remake` folder.
-4. In Steam, set the game launch option to `-Mods="GothicSeamlessCoop"`.
+
+To use the runes, set the Steam launch option to `-Mods="GothicSeamlessCoop"`.
 
 Both players need the same game version and the same mod version.
 
