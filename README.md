@@ -41,8 +41,9 @@ Most co-op mods give you a lobby and a new character. This one works like Elden 
 
 1. **[Download the latest release](https://github.com/xGamersHub/g1r-seamless-coop-releases/releases/latest)** and grab the zip from *Assets*.
 2. Unpack it into your `Gothic 1 Remake` folder.
-3. Make sure you have **UE4SS for Gothic 1 Remake**. This game needs its own build, not the one on UE4SS's main page.
-4. If the game closes on start, use the [UE4SS Enabler](https://github.com/BAH4EC/Gothic-1-Remake-UE4SS-Enabler).
+3. If the game closes on start, use the [UE4SS Enabler](https://github.com/BAH4EC/Gothic-1-Remake-UE4SS-Enabler).
+
+The zip already includes UE4SS, so there is nothing else to download. If you already play with UE4SS mods, unpacking is enough.
 
 Both players need the **same game version** and the **same mod version**.
 
